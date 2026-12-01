@@ -1,4 +1,4 @@
-# Aerobrowse Gumloop preview
+# Aerobrowse
 
 Current reviewed Aerobrowse website, with all CSS, JavaScript, fonts and icons embedded in index.html. Open it directly or serve with any static web server. No build step, package install or external animation library.
 

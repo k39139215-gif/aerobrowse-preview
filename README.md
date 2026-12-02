@@ -9,3 +9,5 @@ Includes responsive layout, keyboard focus, reduced motion, headline and section
 The Before / Improved Figma comparison is separate. Proposed Figma changes have not been applied here.
 
 Font licenses are included in licenses/. This preview uses authored illustrations and does not execute an Aerobrowse session.
+
+The hero and closing icon rows use the original Icon Lab animations: entrances, hover gestures, press and click states, cursor lean, scroll response, idle glances, drag springs and waves. Real code tabs and successful Copy actions cue the matching orbit and steps icons. The lab toolbar is excluded, and reduced motion keeps the icons still.

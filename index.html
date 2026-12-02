@@ -192,9 +192,7 @@ html[data-input="keyboard"] .button,html[data-input="keyboard"] .copy-button,htm
   .hero-support .actions{grid-template-columns:minmax(0,1fr);gap:10px}
 }
 </style>
-<style id="hero-button-label-alignment">
-.hero-support .button>.button-label{position:relative;top:.125em}
-</style>
+
 <meta id="underline-stability-fix" name="underline-rendering" content="fixed-height-clip-reveal">
 <style id="capability-link-size">
 .capabilities-note>.inline-link{font-size:20px}
@@ -447,6 +445,17 @@ FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 
 -->
+<style id="button-icon-alignment">
+.button{gap:8px}
+.button>.button-label{display:block;position:static;line-height:20px}
+.button>.icon,.button>.action-icon-swap{display:block;width:18px;height:18px;flex:0 0 18px;align-self:center}
+.button>.action-icon-swap>.icon{width:100%;height:100%}
+.main-nav .button>.icon{width:16px;height:16px;flex-basis:16px}
+.copy-button{justify-content:center;gap:7px;min-height:32px;line-height:20px;padding:6px 8px}
+.copy-button>span{display:block;line-height:20px}
+.copy-button>.icon{display:block;flex-shrink:0;align-self:center}
+.tabs button{display:inline-flex;align-items:center;justify-content:center;min-height:32px;line-height:20px}
+</style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -473,8 +482,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
         <a class="nav-detail" data-hover="underline" href="#capabilities">The toolkit</a>
         <a class="nav-detail" data-hover="underline" href="#how">How it works</a>
         <a class="nav-detail" data-hover="underline" href="#opensource">Open source</a>
-        <a class="button secondary nav-docs" data-hover="turn" href="https://github.com/k39139215-gif/aerobrowse/blob/main/AGENT_QUICKSTART.md">Read the docs <svg class="icon action-icon action-icon-turn" viewBox="0 0 20 20" aria-hidden="true"><g class="action-turn-glyph"><path d="M5 15 15 5M5 5h10v10"/></g></svg></a>
-        <a class="button nav-github" href="https://github.com/k39139215-gif/aerobrowse"><svg class="icon"><use href="#github"/></svg><span>GitHub</span></a>
+        <a class="button secondary nav-docs" data-hover="turn" href="https://github.com/k39139215-gif/aerobrowse/blob/main/AGENT_QUICKSTART.md"><span class="button-label">Read the docs</span><svg class="icon action-icon action-icon-turn" viewBox="0 0 20 20" aria-hidden="true"><g class="action-turn-glyph"><path d="M5 15 15 5M5 5h10v10"/></g></svg></a>
+        <a class="button nav-github" href="https://github.com/k39139215-gif/aerobrowse"><svg class="icon"><use href="#github"/></svg><span class="button-label">GitHub</span></a>
       </nav>
     </div>
   </header>
@@ -560,7 +569,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
       </div>
     </section>
 
-    <section class="open-source container" id="opensource" aria-labelledby="opensource-title"><div class="closing-island"><div class="symbols" data-row="close" aria-hidden="true"><span class="symbol-hover" data-symbol="diamond"><svg class="violet"><g class="symbol-glyph"><use href="#diamond"/></g></svg></span><span class="symbol-hover" data-symbol="arch"><svg class="coral"><g class="symbol-glyph"><use href="#arch"/></g></svg></span><span class="symbol-hover" data-symbol="orbit"><svg class="blue"><g class="symbol-glyph"><use href="#orbit"/></g></svg></span><span class="symbol-hover" data-symbol="steps"><svg class="lime"><g class="symbol-glyph"><use href="#steps"/></g></svg></span></div><p class="eyebrow">Open source. Open to your ideas.</p><h2 id="opensource-title">Your next browser tool<br>starts in the <em class="accent">open.</em></h2><p class="closing-description">Explore the source, read the contracts,<br>and build from the checkout. MIT licensed.</p><a class="button" data-hover="turn" href="https://github.com/k39139215-gif/aerobrowse">Explore the repository <svg class="icon action-icon action-icon-turn" viewBox="0 0 20 20" aria-hidden="true"><g class="action-turn-glyph"><path d="M5 15 15 5M5 5h10v10"/></g></svg></a></div><p class="readiness-note">Built in the open, still being hardened. The reviewed local checkout is not production-ready; its docs describe that revision, not every capability on main. <a href="https://github.com/k39139215-gif/aerobrowse/blob/main/ENGINEERING_REPORT.md">Read the engineering notes <span aria-hidden="true">↗</span></a></p></section>
+    <section class="open-source container" id="opensource" aria-labelledby="opensource-title"><div class="closing-island"><div class="symbols" data-row="close" aria-hidden="true"><span class="symbol-hover" data-symbol="diamond"><svg class="violet"><g class="symbol-glyph"><use href="#diamond"/></g></svg></span><span class="symbol-hover" data-symbol="arch"><svg class="coral"><g class="symbol-glyph"><use href="#arch"/></g></svg></span><span class="symbol-hover" data-symbol="orbit"><svg class="blue"><g class="symbol-glyph"><use href="#orbit"/></g></svg></span><span class="symbol-hover" data-symbol="steps"><svg class="lime"><g class="symbol-glyph"><use href="#steps"/></g></svg></span></div><p class="eyebrow">Open source. Open to your ideas.</p><h2 id="opensource-title">Your next browser tool<br>starts in the <em class="accent">open.</em></h2><p class="closing-description">Explore the source, read the contracts,<br>and build from the checkout. MIT licensed.</p><a class="button" data-hover="turn" href="https://github.com/k39139215-gif/aerobrowse"><span class="button-label">Explore the repository</span><svg class="icon action-icon action-icon-turn" viewBox="0 0 20 20" aria-hidden="true"><g class="action-turn-glyph"><path d="M5 15 15 5M5 5h10v10"/></g></svg></a></div><p class="readiness-note">Built in the open, still being hardened. The reviewed local checkout is not production-ready; its docs describe that revision, not every capability on main. <a href="https://github.com/k39139215-gif/aerobrowse/blob/main/ENGINEERING_REPORT.md">Read the engineering notes <span aria-hidden="true">↗</span></a></p></section>
   </main>
 
   <footer class="footer container"><div class="footer-directory"><div class="footer-identity"><a class="brand" href="#main" aria-label="Aerobrowse home"><svg aria-hidden="true"><use href="#mark"/></svg><span>Aerobrowse</span></a><p>A browser toolkit<br>for your AI agents.</p></div><div><h2>Explore</h2><a data-hover="underline" href="#capabilities">The toolkit</a><a data-hover="underline" href="#how">How it works</a><a data-hover="underline" href="#opensource">Open source</a></div><div><h2>Documentation</h2><a data-hover="underline" href="https://github.com/k39139215-gif/aerobrowse/blob/main/AGENT_QUICKSTART.md">Agent quickstart</a><a data-hover="underline" href="https://github.com/k39139215-gif/aerobrowse/blob/main/docs/ENGINE_PARITY.md">Engine capabilities</a><a data-hover="underline" href="https://github.com/k39139215-gif/aerobrowse/blob/main/docs/FAQ.md">Project FAQ</a></div><div><h2>Project</h2><a data-hover="underline" href="https://github.com/k39139215-gif/aerobrowse">GitHub repository</a><a data-hover="underline" href="https://github.com/k39139215-gif/aerobrowse/blob/main/CONTRIBUTING.md">Contributing</a><a data-hover="underline" href="https://github.com/k39139215-gif/aerobrowse/blob/main/SECURITY.md">Security model</a></div></div><div class="footer-bottom"><span>Open-source browser automation.</span><a href="https://github.com/k39139215-gif/aerobrowse/blob/main/LICENSE">MIT license <svg class="icon"><use href="#external"/></svg></a><a href="#main">Back to top ↑</a></div></footer>
